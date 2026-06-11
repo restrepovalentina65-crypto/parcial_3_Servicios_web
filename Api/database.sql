@@ -1,0 +1,7 @@
+CREATE TABLE Personas (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Nombre VARCHAR(100) NOT NULL,
+    Apellido VARCHAR(100) NOT NULL,
+    Edad INT NOT NULL,
+    Correo VARCHAR(150) NOT NULL
+);
